@@ -1,0 +1,35 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 20, b = 10;
+    short int x = 5;
+    long int y = 1000;
+    float f = 12.5;
+    double d = 25.75;
+    char ch = 'A';
+
+    printf("Integer = %d\n", a);
+    printf("Short Integer = %hd\n", x);
+    printf("Long Integer = %ld\n", y);
+    printf("Float = %.2f\n", f);
+    printf("Double = %.2lf\n", d);
+    printf("Character = %c\n", ch);
+
+    printf("\nSize of int = %zu bytes\n", sizeof(a));
+    printf("Size of short int = %zu bytes\n", sizeof(x));
+    printf("Size of long int = %zu bytes\n", sizeof(y));
+    printf("Size of float = %zu bytes\n", sizeof(f));
+    printf("Size of double = %zu bytes\n", sizeof(d));
+    printf("Size of char = %zu byte\n", sizeof(ch));
+
+    printf("\nArithmetic Operations\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Remainder = %d\n", a % b);
+
+    return 0;
+}
