@@ -1,0 +1,41 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10, b = 5;
+
+    printf("Arithmetic Operations\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Modulus = %d\n", a % b);
+
+    printf("\nRelational Operations\n");
+    printf("a > b = %d\n", a > b);
+    printf("a < b = %d\n", a < b);
+    printf("a == b = %d\n", a == b);
+
+    printf("\nLogical Operations\n");
+    printf("AND = %d\n", a > 5 && b < 10);
+    printf("OR = %d\n", a < 5 || b < 10);
+    printf("NOT = %d\n", !(a > b));
+
+    printf("\nAssignment Operation\n");
+    a += 5;
+    printf("a += 5 = %d\n", a);
+
+    printf("\nIncrement and Decrement\n");
+    a++;
+    printf("Increment = %d\n", a);
+    b--;
+    printf("Decrement = %d\n", b);
+
+    printf("\nBitwise Operations\n");
+    printf("AND = %d\n", 10 & 5);
+    printf("OR = %d\n", 10 | 5);
+    printf("XOR = %d\n", 10 ^ 5);
+
+    return 0;
+}
