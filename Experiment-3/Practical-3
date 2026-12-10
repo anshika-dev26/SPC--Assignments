@@ -1,0 +1,18 @@
+#include <stdio.h>
+#define PI 3.14
+#define AGE 19
+int main()
+{
+   float radius, area;
+
+    printf("Enter radius: ");
+    scanf("%f", &radius);
+
+    area = PI * radius * radius;
+
+    printf("Value of PI = %.2f\n", PI);
+    printf("Age = %d\n", AGE);
+    printf("Area of circle = %.2f\n", area);
+
+    return 0;
+}
